@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "scenario_id": "ec1fba1d-1cdc-4163-955b-7d19f5c2d6f9",
+  "skill_id": "daae50e7-126d-4f27-be92-0e5342812e10",
+  "sort_order": 36,
+  "tools": {
+    "antigravity": true,
+    "codex": true,
+    "gemini_cli": true,
+    "hermes": true,
+    "openclaw": true,
+    "windsurf": true
+  }
+}
