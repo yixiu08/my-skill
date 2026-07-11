@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a76b18ea-9521-465b-ad79-e3124d39f49d",
+  "path": "setup-pre-commit",
+  "path_key": "setup-pre-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\misc\\setup-pre-commit",
+    "branch": null
+  }
+}

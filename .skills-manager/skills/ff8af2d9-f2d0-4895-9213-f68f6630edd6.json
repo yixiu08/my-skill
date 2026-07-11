@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff8af2d9-f2d0-4895-9213-f68f6630edd6",
+  "path": "prototype",
+  "path_key": "prototype",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\engineering\\prototype",
+    "branch": null
+  }
+}

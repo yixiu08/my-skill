@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8367c4a-a6f6-45f5-85ae-fc0f2ae81d9c",
+  "path": "request-refactor-plan",
+  "path_key": "request-refactor-plan",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\deprecated\\request-refactor-plan",
+    "branch": null
+  }
+}

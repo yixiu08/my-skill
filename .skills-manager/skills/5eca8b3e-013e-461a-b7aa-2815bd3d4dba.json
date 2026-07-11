@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5eca8b3e-013e-461a-b7aa-2815bd3d4dba",
+  "path": "resolving-merge-conflicts",
+  "path_key": "resolving-merge-conflicts",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\engineering\\resolving-merge-conflicts",
+    "branch": null
+  }
+}

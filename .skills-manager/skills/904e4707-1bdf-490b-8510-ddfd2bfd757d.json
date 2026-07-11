@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "904e4707-1bdf-490b-8510-ddfd2bfd757d",
+  "path": "wizard",
+  "path_key": "wizard",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\in-progress\\wizard",
+    "branch": null
+  }
+}

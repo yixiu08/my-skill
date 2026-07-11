@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3dd8ac78-66c0-4a4e-b97f-46b15b7b6964",
+  "path": "wayfinder",
+  "path_key": "wayfinder",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\in-progress\\wayfinder",
+    "branch": null
+  }
+}

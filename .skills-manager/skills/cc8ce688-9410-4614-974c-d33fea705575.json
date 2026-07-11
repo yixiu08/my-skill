@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cc8ce688-9410-4614-974c-d33fea705575",
+  "path": "obsidian-vault",
+  "path_key": "obsidian-vault",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\personal\\obsidian-vault",
+    "branch": null
+  }
+}

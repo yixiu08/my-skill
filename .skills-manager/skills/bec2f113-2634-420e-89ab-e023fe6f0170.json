@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bec2f113-2634-420e-89ab-e023fe6f0170",
+  "path": "qa",
+  "path_key": "qa",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\deprecated\\qa",
+    "branch": null
+  }
+}

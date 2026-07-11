@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6f4cbac0-5d61-40f2-bf13-0b8798fe7d37",
+  "path": "to-prd",
+  "path_key": "to-prd",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\engineering\\to-prd",
+    "branch": null
+  }
+}

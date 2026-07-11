@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "df2dd37e-ac94-4a6f-a297-34efe2e217d2",
+  "path": "ask-matt",
+  "path_key": "ask-matt",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\engineering\\ask-matt",
+    "branch": null
+  }
+}

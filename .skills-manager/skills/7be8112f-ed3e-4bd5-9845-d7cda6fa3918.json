@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7be8112f-ed3e-4bd5-9845-d7cda6fa3918",
+  "path": "diagnosing-bugs",
+  "path_key": "diagnosing-bugs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\engineering\\diagnosing-bugs",
+    "branch": null
+  }
+}

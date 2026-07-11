@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4df2e458-9a43-4416-97dd-52705199fdca",
+  "path": "ubiquitous-language",
+  "path_key": "ubiquitous-language",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\deprecated\\ubiquitous-language",
+    "branch": null
+  }
+}

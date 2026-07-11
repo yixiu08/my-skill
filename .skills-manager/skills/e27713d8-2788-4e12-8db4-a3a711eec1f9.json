@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e27713d8-2788-4e12-8db4-a3a711eec1f9",
+  "path": "research",
+  "path_key": "research",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\engineering\\research",
+    "branch": null
+  }
+}

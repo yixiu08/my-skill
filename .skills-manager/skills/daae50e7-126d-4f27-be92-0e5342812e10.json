@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "daae50e7-126d-4f27-be92-0e5342812e10",
+  "path": "writing-great-skills",
+  "path_key": "writing-great-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\productivity\\writing-great-skills",
+    "branch": null
+  }
+}

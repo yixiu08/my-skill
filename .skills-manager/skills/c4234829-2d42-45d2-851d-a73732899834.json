@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4234829-2d42-45d2-851d-a73732899834",
+  "path": "edit-article",
+  "path_key": "edit-article",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\personal\\edit-article",
+    "branch": null
+  }
+}

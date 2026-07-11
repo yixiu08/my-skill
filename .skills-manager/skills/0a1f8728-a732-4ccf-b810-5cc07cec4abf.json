@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0a1f8728-a732-4ccf-b810-5cc07cec4abf",
+  "path": "design-an-interface",
+  "path_key": "design-an-interface",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/vinvcn/mattpocock-skills-zh-CN",
+    "subpath": "skills\\deprecated\\design-an-interface",
+    "branch": null
+  }
+}
